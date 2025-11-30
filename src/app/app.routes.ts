@@ -6,6 +6,6 @@ import { HomeComponent } from './home/home.component';
 
 export const routes: Routes = [
     { path: '', component: HomeComponent },
-    { path: 'hobby',component: HobbyComponent},
+    { path: 'hobbies',component: HobbyComponent},
     { path: 'contact', component: ContactComponent},
 ];
